@@ -15,7 +15,8 @@
     "utils": "@workspace/ui/lib/utils",
     "hooks": "@workspace/ui/hooks",
     "lib": "@workspace/ui/lib",
-    "ui": "@workspace/ui/components"
+    "ui": "@workspace/ui/components",
+    "providers": "@workspace/ui/providers"
   },
   "rtl": false,
   "menuColor": "inverted-translucent",

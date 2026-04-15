@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-04-13 16:26+0500\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: kk\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/routes/_layout/feed.tsx:18
+#~ msgid "{count, plural, one {# item} other {# items}}"
+#~ msgstr ""
+
+#: src/routes/_layout/feed.tsx:46
+#~ msgid "Add item"
+#~ msgstr ""
+
+#: src/routes/_layout/profile.tsx:138
+msgid "Add to Home Screen"
+msgstr "Басты экранға қосу"
+
+#: src/routes/_layout/profile.tsx:152
+msgid "Already added"
+msgstr "Қосылған"
+
+#: src/components/bottom-navigation.tsx:60
+msgid "Cart"
+msgstr "Себет"
+
+#: src/routes/_layout/profile.tsx:162
+#: src/routes/_layout/profile.tsx:186
+msgid "Close"
+msgstr "Жабу"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:63
+#: src/routes/_layout/profile.tsx:96
+msgid "Dark theme"
+msgstr "Қараңғы түстер"
+
+#: src/routes/_layout/profile.tsx:67
+msgid "Failed to add to home screen"
+msgstr "Басты экранға қосу мүмкін емес"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:63
+#: src/routes/_layout/profile.tsx:123
+msgid "Kazakh"
+msgstr "Қазақ тілі"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:66
+msgid "Kazakh language locale."
+msgstr "Қазақ тіліндегі интерфейс."
+
+#: src/routes/_layout/profile.themeDrawer.tsx:77
+#: src/routes/_layout/profile.tsx:98
+msgid "Light theme"
+msgstr "Жарық түстер"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:51
+#: src/routes/_layout/profile.tsx:115
+msgid "Locale Switcher"
+msgstr "Тілді таңдау"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:66
+msgid "Minimal color contrast for dark backgrounds."
+msgstr "Қараңғы фон үшін минималды контраст."
+
+#: src/routes/_layout/profile.themeDrawer.tsx:80
+msgid "Minimal color contrast for light backgrounds."
+msgstr "Жарық фон үшін минималды контраст."
+
+#: src/components/bottom-navigation.tsx:45
+msgid "My Orders"
+msgstr "Тапсырыстар"
+
+#: src/components/bottom-navigation.tsx:33
+msgid "Restaurants"
+msgstr "Дәмханалар"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:77
+#: src/routes/_layout/profile.tsx:121
+msgid "Russian"
+msgstr "Орыс тілі"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:80
+msgid "Russian language locale."
+msgstr "Орыс тіліндегі интерфейс."
+
+#: src/routes/_layout/profile.localeDrawer.tsx:54
+msgid "Select your preferred language."
+msgstr "Қалаған тілді таңдаңыз."
+
+#: src/routes/_layout/profile.themeDrawer.tsx:54
+msgid "Select your preferred theme."
+msgstr "Қалаған түс тақырыбын таңдаңыз."
+
+#: src/routes/_layout/profile.tsx:81
+msgid "Settings"
+msgstr "Баптаулар"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:91
+#: src/routes/_layout/profile.tsx:100
+msgid "System theme"
+msgstr "Жүйелік тақырып"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:51
+#: src/routes/_layout/profile.tsx:90
+msgid "Theme Switcher"
+msgstr "Түс тақырыбын таңдау"
+
+#: src/routes/_layout/profile.tsx:155
+msgid "This app is already on your home screen."
+msgstr "Қосымша басты экранға әлдеқашан қосылған."
+
+#: src/routes/_layout/profile.tsx:179
+msgid "This feature is not supported on your device."
+msgstr ""
+
+#: src/routes/_layout/profile.tsx:176
+msgid "Unsupported"
+msgstr ""
+
+#: src/routes/_layout/profile.themeDrawer.tsx:94
+msgid "Uses the system's color scheme."
+msgstr "Жүйе тақырыбын пайдалану."

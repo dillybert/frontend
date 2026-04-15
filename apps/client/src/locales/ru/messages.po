@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-04-13 16:26+0500\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: ru\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 ? 1 : 2);\n"
+
+#: src/routes/_layout/feed.tsx:18
+#~ msgid "{count, plural, one {# item} other {# items}}"
+#~ msgstr "{count, plural, one {# item} other {# items}}"
+
+#: src/routes/_layout/feed.tsx:46
+#~ msgid "Add item"
+#~ msgstr "Add item"
+
+#: src/routes/_layout/profile.tsx:138
+msgid "Add to Home Screen"
+msgstr "Добавить на главный экран"
+
+#: src/routes/_layout/profile.tsx:152
+msgid "Already added"
+msgstr "Уже добавлено"
+
+#: src/components/bottom-navigation.tsx:60
+msgid "Cart"
+msgstr "Корзина"
+
+#: src/routes/_layout/profile.tsx:162
+#: src/routes/_layout/profile.tsx:186
+msgid "Close"
+msgstr "Закрыть"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:63
+#: src/routes/_layout/profile.tsx:96
+msgid "Dark theme"
+msgstr "Тёмная тема"
+
+#: src/routes/_layout/profile.tsx:67
+msgid "Failed to add to home screen"
+msgstr "Не удалось добавить на главный экран"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:63
+#: src/routes/_layout/profile.tsx:123
+msgid "Kazakh"
+msgstr "Казахский"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:66
+msgid "Kazakh language locale."
+msgstr "Казахский язык интерфейса."
+
+#: src/routes/_layout/profile.themeDrawer.tsx:77
+#: src/routes/_layout/profile.tsx:98
+msgid "Light theme"
+msgstr "Светлая тема"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:51
+#: src/routes/_layout/profile.tsx:115
+msgid "Locale Switcher"
+msgstr "Выбор языка"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:66
+msgid "Minimal color contrast for dark backgrounds."
+msgstr "Минимальный контраст для тёмного фона."
+
+#: src/routes/_layout/profile.themeDrawer.tsx:80
+msgid "Minimal color contrast for light backgrounds."
+msgstr "Минимальный контраст для светлого фона."
+
+#: src/components/bottom-navigation.tsx:45
+msgid "My Orders"
+msgstr "Мои заказы"
+
+#: src/components/bottom-navigation.tsx:33
+msgid "Restaurants"
+msgstr "Заведения"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:77
+#: src/routes/_layout/profile.tsx:121
+msgid "Russian"
+msgstr "Русский"
+
+#: src/routes/_layout/profile.localeDrawer.tsx:80
+msgid "Russian language locale."
+msgstr "Русский язык интерфейса."
+
+#: src/routes/_layout/profile.localeDrawer.tsx:54
+msgid "Select your preferred language."
+msgstr "Выберите язык интерфейса."
+
+#: src/routes/_layout/profile.themeDrawer.tsx:54
+msgid "Select your preferred theme."
+msgstr "Выберите предпочтительную тему."
+
+#: src/routes/_layout/profile.tsx:81
+msgid "Settings"
+msgstr "Настройки"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:91
+#: src/routes/_layout/profile.tsx:100
+msgid "System theme"
+msgstr "Системная тема"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:51
+#: src/routes/_layout/profile.tsx:90
+msgid "Theme Switcher"
+msgstr "Выбор темы"
+
+#: src/routes/_layout/profile.tsx:155
+msgid "This app is already on your home screen."
+msgstr "Приложение уже добавлено на главный экран."
+
+#: src/routes/_layout/profile.tsx:179
+msgid "This feature is not supported on your device."
+msgstr "This feature is not supported on your device."
+
+#: src/routes/_layout/profile.tsx:176
+msgid "Unsupported"
+msgstr "Unsupported"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:94
+msgid "Uses the system's color scheme."
+msgstr "Использовать системную тему."
