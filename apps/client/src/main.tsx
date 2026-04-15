@@ -1,5 +1,6 @@
 import { StrictMode } from "react"
 import { createRoot } from "react-dom/client"
+import { Analytics } from "@vercel/analytics/next"
 
 import "@workspace/ui/globals.css"
 import { ThemeProvider } from "@workspace/ui/providers/theme-provider"
@@ -79,6 +80,7 @@ async function bootstrap() {
           </I18nProvider>
         </InsetsProvider>
       </ThemeProvider>
+      <Analytics />
     </StrictMode>
   )
 }
