@@ -1,6 +1,6 @@
 import { useEffect, useCallback } from "react"
 import { useRouter, useNavigate, useLocation } from "@tanstack/react-router"
-import { backButton, hapticFeedback } from "@tma.js/sdk-react"
+import { backButton } from "@tma.js/sdk-react"
 
 const TAB_ROUTES = new Set(["/feed", "/orders", "/cart", "/profile"])
 
@@ -14,8 +14,6 @@ export function useTelegramBackButton() {
   const isFeed = pathname === "/feed"
 
   const handleClick = useCallback(() => {
-    hapticFeedback.notificationOccurred("success")
-
     if (!isTab) {
       router.history.back()
       return
