@@ -4,7 +4,6 @@ import {
   Drawer,
   DrawerContent,
   DrawerDescription,
-  DrawerFooter,
   DrawerHeader,
   DrawerTitle,
 } from "@workspace/ui/components/drawer"
@@ -21,6 +20,7 @@ import {
 } from "@workspace/ui/components/radio-group"
 import { Trans } from "@lingui/react/macro"
 import { useState } from "react"
+import { viewport } from "@tma.js/sdk-react"
 
 export const Route = createFileRoute("/_layout/profile/themeDrawer")({
   component: RouteComponent,
@@ -30,6 +30,8 @@ function RouteComponent() {
   const router = useRouter()
   const { theme, setTheme } = useTheme()
 
+  const insets = viewport.safeAreaInsets()
+  const contentInsets = viewport.contentSafeAreaInsets()
   const [isOpen, setIsOpen] = useState(true)
 
   return (
@@ -40,7 +42,11 @@ function RouteComponent() {
         if (!open) router.history.back()
       }}
     >
-      <DrawerContent>
+      <DrawerContent
+        style={{
+          paddingBottom: insets.bottom + contentInsets.bottom,
+        }}
+      >
         <RadioGroup
           value={theme}
           onValueChange={setTheme}
@@ -97,8 +103,6 @@ function RouteComponent() {
             </Field>
           </FieldLabel>
         </RadioGroup>
-
-        <DrawerFooter />
       </DrawerContent>
     </Drawer>
   )

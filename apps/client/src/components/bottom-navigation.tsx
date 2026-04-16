@@ -9,15 +9,18 @@ import {
   AvatarImage,
 } from "@workspace/ui/components/avatar"
 import { Trans } from "@lingui/react/macro"
+import { useLaunchParams } from "@tma.js/sdk-react"
 
 export function BottomNavigation({
   className,
   ...props
 }: React.ComponentProps<"div">) {
+  const launchParams = useLaunchParams()
+
   return (
     <div
       className={cn(
-        "flex h-16 border-t border-b-0 border-sidebar-border bg-sidebar select-none",
+        "flex h-16 border-t border-sidebar-border bg-sidebar select-none",
         className
       )}
       {...props}
@@ -70,7 +73,7 @@ export function BottomNavigation({
         <Avatar size="lg">
           <AvatarImage
             className="border-2 border-sidebar-border transition-colors group-[.active]:border-sidebar-primary"
-            src="https://picsum.photos/50/50"
+            src={launchParams.tgWebAppData?.user?.photo_url}
             alt="Avatar"
           />
           <AvatarFallback>AV</AvatarFallback>

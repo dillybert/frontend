@@ -3,7 +3,6 @@ import {
   Drawer,
   DrawerContent,
   DrawerDescription,
-  DrawerFooter,
   DrawerHeader,
   DrawerTitle,
 } from "@workspace/ui/components/drawer"
@@ -21,6 +20,7 @@ import {
 import { Trans, useLingui } from "@lingui/react/macro"
 import { useState } from "react"
 import { loadLocale } from "@/i18n"
+import { viewport } from "@tma.js/sdk-react"
 
 export const Route = createFileRoute("/_layout/profile/localeDrawer")({
   component: RouteComponent,
@@ -30,6 +30,8 @@ function RouteComponent() {
   const router = useRouter()
   const { i18n } = useLingui()
 
+  const insets = viewport.safeAreaInsets()
+  const contentInsets = viewport.contentSafeAreaInsets()
   const [isOpen, setIsOpen] = useState(true)
 
   return (
@@ -40,7 +42,11 @@ function RouteComponent() {
         if (!open) router.history.back()
       }}
     >
-      <DrawerContent>
+      <DrawerContent
+        style={{
+          paddingBottom: insets.bottom + contentInsets.bottom,
+        }}
+      >
         <RadioGroup
           onValueChange={loadLocale}
           defaultValue={i18n.locale}
@@ -83,8 +89,6 @@ function RouteComponent() {
             </Field>
           </FieldLabel>
         </RadioGroup>
-
-        <DrawerFooter />
       </DrawerContent>
     </Drawer>
   )

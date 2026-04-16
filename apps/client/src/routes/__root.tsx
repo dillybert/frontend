@@ -2,7 +2,6 @@
 import { createRootRoute, Link, Outlet } from "@tanstack/react-router"
 import { useTelegramBackButton } from "../hooks/useBackButton"
 import { Header } from "@/components/header"
-import { useContentInsets, useInsets } from "@/providers/insets-provider"
 import {
   Empty,
   EmptyContent,
@@ -13,23 +12,29 @@ import {
 import { Button } from "@workspace/ui/components/button"
 import { Toaster } from "@workspace/ui/components/sonner"
 import { CircleAlert, CircleCheck, CircleX, LoaderCircle } from "lucide-react"
+import { viewport } from "@tma.js/sdk-react"
 
 function RootLayout() {
   useTelegramBackButton()
-  const insets = useInsets()
-  const contentInsets = useContentInsets()
+  const insets = viewport.safeAreaInsets()
+  const contentInsets = viewport.contentSafeAreaInsets()
 
   return (
     <div
       style={{
-        paddingTop: insets.top,
-        paddingBottom: insets.bottom,
         paddingLeft: insets.left,
         paddingRight: insets.right,
       }}
       className="flex h-svh w-svw flex-col overflow-hidden"
     >
-      <Header style={{ height: contentInsets.top }} />
+      <div
+        style={{ height: insets.top }}
+        className="bg-black/20 dark:bg-background"
+      ></div>
+      <Header
+        style={{ height: contentInsets.top }}
+        className="overflow-hidden"
+      />
       <div className="flex-1 overflow-hidden">
         <Outlet />
       </div>
@@ -54,6 +59,10 @@ function RootLayout() {
           },
         }}
       />
+      <div
+        style={{ height: insets.bottom }}
+        className="bg-black/20 dark:bg-background"
+      ></div>
     </div>
   )
 }
