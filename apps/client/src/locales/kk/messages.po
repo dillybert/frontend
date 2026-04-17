@@ -17,114 +17,135 @@ msgstr ""
 #~ msgid "{count, plural, one {# item} other {# items}}"
 #~ msgstr ""
 
-#: src/routes/_layout/feed.tsx:46
-#~ msgid "Add item"
-#~ msgstr ""
-
-#: src/routes/_layout/profile.tsx:138
+#: src/routes/_layout/profile.tsx:201
 msgid "Add to Home Screen"
 msgstr "Басты экранға қосу"
 
-#: src/routes/_layout/profile.tsx:152
+#: src/routes/_layout/profile.tsx:244
 msgid "Already added"
 msgstr "Қосылған"
 
-#: src/components/bottom-navigation.tsx:60
+#: src/routes/_layout/profile.tsx:234
+msgid "App version"
+msgstr "Қосымша нұсқасы"
+
+#: src/components/bottom-navigation.tsx:63
 msgid "Cart"
 msgstr "Себет"
 
-#: src/routes/_layout/profile.tsx:162
-#: src/routes/_layout/profile.tsx:186
+#: src/routes/_layout/profile.tsx:254
+#: src/routes/_layout/profile.tsx:278
 msgid "Close"
 msgstr "Жабу"
 
-#: src/routes/_layout/profile.themeDrawer.tsx:63
-#: src/routes/_layout/profile.tsx:96
+#: src/routes/_layout/profile.themeDrawer.tsx:70
+#: src/routes/_layout/profile.tsx:159
 msgid "Dark theme"
 msgstr "Қараңғы түстер"
 
-#: src/routes/_layout/profile.tsx:67
+#: src/routes/_layout/profile.tsx:83
 msgid "Failed to add to home screen"
 msgstr "Басты экранға қосу мүмкін емес"
 
-#: src/routes/_layout/profile.localeDrawer.tsx:63
-#: src/routes/_layout/profile.tsx:123
+#: src/routes/_layout/profile.localeDrawer.tsx:70
+#: src/routes/_layout/profile.tsx:186
 msgid "Kazakh"
 msgstr "Қазақ тілі"
 
-#: src/routes/_layout/profile.localeDrawer.tsx:66
+#: src/routes/_layout/profile.localeDrawer.tsx:73
 msgid "Kazakh language locale."
 msgstr "Қазақ тіліндегі интерфейс."
 
-#: src/routes/_layout/profile.themeDrawer.tsx:77
-#: src/routes/_layout/profile.tsx:98
+#: src/routes/_layout/profile.tsx:210
+msgid "Legal"
+msgstr "Құқықтық ақпарат"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:84
+#: src/routes/_layout/profile.tsx:161
 msgid "Light theme"
 msgstr "Жарық түстер"
 
-#: src/routes/_layout/profile.localeDrawer.tsx:51
-#: src/routes/_layout/profile.tsx:115
+#: src/routes/_layout/profile.localeDrawer.tsx:58
+#: src/routes/_layout/profile.tsx:178
 msgid "Locale Switcher"
 msgstr "Тілді таңдау"
 
-#: src/routes/_layout/profile.themeDrawer.tsx:66
+#: src/routes/_layout/profile.themeDrawer.tsx:73
 msgid "Minimal color contrast for dark backgrounds."
 msgstr "Қараңғы фон үшін минималды контраст."
 
-#: src/routes/_layout/profile.themeDrawer.tsx:80
+#: src/routes/_layout/profile.themeDrawer.tsx:87
 msgid "Minimal color contrast for light backgrounds."
 msgstr "Жарық фон үшін минималды контраст."
 
-#: src/components/bottom-navigation.tsx:45
+#: src/components/bottom-navigation.tsx:48
 msgid "My Orders"
 msgstr "Тапсырыстар"
 
-#: src/components/bottom-navigation.tsx:33
+#: src/routes/_layout/profile.tsx:217
+msgid "Privacy Policy"
+msgstr "Жеке деректерді қорғау саясаты"
+
+
+#: src/components/bottom-navigation.tsx:36
 msgid "Restaurants"
 msgstr "Дәмханалар"
 
-#: src/routes/_layout/profile.localeDrawer.tsx:77
-#: src/routes/_layout/profile.tsx:121
+#: src/routes/_layout/profile.localeDrawer.tsx:84
+#: src/routes/_layout/profile.tsx:184
 msgid "Russian"
 msgstr "Орыс тілі"
 
-#: src/routes/_layout/profile.localeDrawer.tsx:80
+#: src/routes/_layout/profile.localeDrawer.tsx:87
 msgid "Russian language locale."
 msgstr "Орыс тіліндегі интерфейс."
 
-#: src/routes/_layout/profile.localeDrawer.tsx:54
+#: src/routes/_layout/profile.localeDrawer.tsx:61
 msgid "Select your preferred language."
 msgstr "Қалаған тілді таңдаңыз."
 
-#: src/routes/_layout/profile.themeDrawer.tsx:54
+#: src/routes/_layout/profile.themeDrawer.tsx:61
 msgid "Select your preferred theme."
 msgstr "Қалаған түс тақырыбын таңдаңыз."
 
-#: src/routes/_layout/profile.tsx:81
+#: src/routes/_layout/profile.tsx:144
 msgid "Settings"
 msgstr "Баптаулар"
 
-#: src/routes/_layout/profile.themeDrawer.tsx:91
-#: src/routes/_layout/profile.tsx:100
+#: src/routes/_layout/profile.themeDrawer.tsx:98
+#: src/routes/_layout/profile.tsx:163
 msgid "System theme"
 msgstr "Жүйелік тақырып"
 
-#: src/routes/_layout/profile.themeDrawer.tsx:51
-#: src/routes/_layout/profile.tsx:90
+#: src/routes/_layout/profile.tsx:226
+msgid "Terms of Service"
+msgstr "Пайдалану шарттары"
+
+#: src/routes/_layout/profile.themeDrawer.tsx:58
+#: src/routes/_layout/profile.tsx:153
 msgid "Theme Switcher"
 msgstr "Түс тақырыбын таңдау"
 
-#: src/routes/_layout/profile.tsx:155
+#: src/routes/_layout/profile.tsx:247
 msgid "This app is already on your home screen."
 msgstr "Қосымша басты экранға әлдеқашан қосылған."
 
-#: src/routes/_layout/profile.tsx:179
+#: src/routes/_layout/profile.tsx:271
 msgid "This feature is not supported on your device."
 msgstr ""
 
-#: src/routes/_layout/profile.tsx:176
+#: src/routes/_layout/profile.tsx:268
 msgid "Unsupported"
 msgstr ""
 
-#: src/routes/_layout/profile.themeDrawer.tsx:94
+#: src/routes/_layout/profile.themeDrawer.tsx:101
 msgid "Uses the system's color scheme."
 msgstr "Жүйе тақырыбын пайдалану."
+
+#: src/routes/_layout/profile.tsx:128
+msgid "Warning"
+msgstr "Ескерту"
+
+#: src/routes/_layout/profile.tsx:131
+msgid "Your name and profile photo will be visible to others when you leave a review. Your contact details and location will only be shared with the restaurant to fulfill your order."
+msgstr "Сіздің атыңыз бен профиль суретіңіз пікір қалдырғанда басқа пайдаланушыларға көрінеді. Сіздің байланыс деректеріңіз және геодеректеріңіз тек тапсырысты орындау үшін мекемеге беріледі."

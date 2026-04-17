@@ -4,6 +4,7 @@ import {
   Drawer,
   DrawerContent,
   DrawerDescription,
+  DrawerFooter,
   DrawerHeader,
   DrawerTitle,
 } from "@workspace/ui/components/drawer"
@@ -103,6 +104,8 @@ function RouteComponent() {
             </Field>
           </FieldLabel>
         </RadioGroup>
+
+        <DrawerFooter />
       </DrawerContent>
     </Drawer>
   )

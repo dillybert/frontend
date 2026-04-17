@@ -7,6 +7,9 @@ import { lingui } from "@lingui/vite-plugin"
 
 // https://vite.dev/config/
 export default defineConfig({
+  define: {
+    __APP_VERSION__: JSON.stringify(process.env.npm_package_version),
+  },
   plugins: [
     tanstackRouter({
       target: "react",
@@ -26,7 +29,7 @@ export default defineConfig({
     },
   },
   server: {
-    allowedHosts: ["hub.ia8f7g.store"],
+    allowedHosts: ["eat.ia8f7g.store"],
     port: 5533,
   },
 })
