@@ -13,6 +13,7 @@ import {
   viewport,
   backButton,
   locationManager,
+  useRawInitData,
 } from "@tma.js/sdk-react"
 
 import { createRouter, RouterProvider } from "@tanstack/react-router"
@@ -20,8 +21,11 @@ import { routeTree } from "./routeTree.gen"
 import { I18nProvider } from "@lingui/react"
 import { i18n } from "@lingui/core"
 import { loadLocale, type Locale, DEFAULT_LOCALE } from "./i18n"
+import { QueryClientProvider } from "@tanstack/react-query"
+import { queryClient } from "./lib/queryClient"
+import { AuthProvider } from "./providers/auth-provider"
 
-const router = createRouter({
+const router = createRouter<typeof routeTree>({
   routeTree,
   defaultViewTransition: true,
   scrollRestoration: true,
@@ -33,10 +37,8 @@ declare module "@tanstack/react-router" {
   }
 }
 
-async function setupTelegram() {
+function setupTelegram() {
   init()
-
-  await viewport.mount()
 
   miniApp.mount()
   backButton.mount()
@@ -50,8 +52,15 @@ async function setupTelegram() {
   swipeBehavior.disableVertical()
 }
 
+async function setupViewport() {
+  viewport.requestFullscreen.ifAvailable()
+
+  await viewport.mount()
+}
+
 async function bootstrap() {
-  await setupTelegram()
+  setupTelegram()
+  await setupViewport()
 
   const rootElement = document.getElementById("root")
 
@@ -71,7 +80,11 @@ async function bootstrap() {
     <StrictMode>
       <ThemeProvider defaultTheme="system" storageKey="client-theme">
         <I18nProvider i18n={i18n}>
-          <RouterProvider router={router} />
+          <QueryClientProvider client={queryClient}>
+            <AuthProvider>
+              <RouterProvider router={router} />
+            </AuthProvider>
+          </QueryClientProvider>
         </I18nProvider>
       </ThemeProvider>
       <Analytics />

@@ -35,20 +35,27 @@ import { toast } from "@workspace/ui/components/sonner"
 import { t } from "@lingui/core/macro"
 import {
   Avatar,
-  AvatarBadge,
   AvatarFallback,
   AvatarImage,
 } from "@workspace/ui/components/avatar"
+import { queryClient } from "@/lib/queryClient"
+import { getProfile } from "@workspace/api/endpoints/profile"
 
 export const Route = createFileRoute("/_layout/profile")({
   component: RouteComponent,
   pendingComponent: PendingComponent,
   loader: async () => {
-    return await new Promise((resolve) => setTimeout(resolve, 5000))
+    return queryClient.ensureQueryData({
+      queryKey: ["me"],
+      queryFn: getProfile,
+      staleTime: 1000 * 60 * 1,
+    })
   },
 })
 
 function RouteComponent() {
+  const data = Route.useLoaderData()
+
   const navigate = useNavigate()
   const { theme } = useTheme()
   const { i18n } = useLingui()
@@ -91,19 +98,18 @@ function RouteComponent() {
     }
   }, [])
 
-  console.log(launchParams)
-
   return (
     <>
       <div className="my-6 flex flex-col items-center gap-1">
-        <Avatar className="h-25 max-h-25 w-25 max-w-25">
+        <Avatar className="h-25 max-h-25 min-h-25 w-25 max-w-25 min-w-25 border-3">
           <AvatarImage
-            className="border-3"
             src={launchParams.tgWebAppData?.user?.photo_url}
             alt="User avatar"
             loading="lazy"
           />
-          <AvatarFallback>AV</AvatarFallback>
+          <AvatarFallback className="text-4xl uppercase">
+            {launchParams.tgWebAppData?.user?.first_name?.slice(0, 2)}
+          </AvatarFallback>
         </Avatar>
 
         {launchParams.tgWebAppData?.user?.username && (
@@ -112,16 +118,18 @@ function RouteComponent() {
           </span>
         )}
 
-        <div className="flex items-center justify-center">
-          <span className="text-md max-w-3/4 truncate font-bold">
+        <div className="flex items-center justify-center gap-1">
+          <span className="max-w-[70vw] min-w-0 truncate text-xl font-bold">
             {launchParams.tgWebAppData?.user?.first_name}
           </span>
+
           <Popover>
             <PopoverTrigger asChild>
               <Button size="icon-sm" variant="ghost">
                 <CircleAlert />
               </Button>
             </PopoverTrigger>
+
             <PopoverContent>
               <PopoverHeader>
                 <PopoverTitle>
@@ -140,7 +148,7 @@ function RouteComponent() {
         </div>
       </div>
 
-      <h1 className="mt-5 mb-2 ml-2 text-xl font-semibold">
+      <h1 className="mt-5 mb-2 px-3 text-xl font-semibold">
         <Trans>Settings</Trans>
       </h1>
       <ul className="rounded-md border bg-card px-3">
@@ -206,7 +214,7 @@ function RouteComponent() {
         </li>
       </ul>
 
-      <h1 className="mt-5 mb-2 ml-2 text-xl font-semibold">
+      <h1 className="mt-5 mb-2 px-3 text-xl font-semibold">
         <Trans>Legal</Trans>
       </h1>
 
@@ -230,9 +238,13 @@ function RouteComponent() {
         </li>
       </ul>
 
-      <p className="mt-4 ml-2 text-center text-sm text-muted-foreground">
+      <p className="mt-4 text-center text-sm text-muted-foreground">
         <Trans>App version</Trans>{" "}
         <span className="underline">v{__APP_VERSION__}</span>
+      </p>
+
+      <p className="mt-4 text-center text-sm text-muted-foreground">
+        {data.name}
       </p>
 
       <Outlet />

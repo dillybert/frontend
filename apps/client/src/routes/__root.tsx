@@ -13,6 +13,7 @@ import { Button } from "@workspace/ui/components/button"
 import { Toaster } from "@workspace/ui/components/sonner"
 import { CircleAlert, CircleCheck, CircleX, LoaderCircle } from "lucide-react"
 import { viewport } from "@tma.js/sdk-react"
+import { request } from "@workspace/api/client/http"
 
 function RootLayout() {
   useTelegramBackButton()
@@ -67,7 +68,28 @@ function RootLayout() {
   )
 }
 
-function NotFound() {
+function ErrorComponent() {
+  return (
+    <Empty className="h-svh">
+      <EmptyHeader>
+        <EmptyTitle>Ошибка</EmptyTitle>
+        <EmptyDescription>
+          Произошла ошибка при загрузке страницы.
+        </EmptyDescription>
+      </EmptyHeader>
+      <EmptyContent>
+        <Button asChild>
+          <Link to="/">Перейти на главную</Link>
+        </Button>
+        <EmptyDescription>
+          Нужна помощь? <a href="#">Сообщите нам об ошибке</a>
+        </EmptyDescription>
+      </EmptyContent>
+    </Empty>
+  )
+}
+
+function NotFoundComponent() {
   return (
     <Empty className="h-full">
       <EmptyHeader>
@@ -88,7 +110,34 @@ function NotFound() {
   )
 }
 
+function PendingComponent() {
+  return <div>Loading...</div>
+}
+
 export const Route = createRootRoute({
   component: RootLayout,
-  notFoundComponent: NotFound,
+  notFoundComponent: NotFoundComponent,
+  errorComponent: ErrorComponent,
+  pendingComponent: PendingComponent,
+  loader: async ({ context }) => {
+    const token = localStorage.getItem("accessToken")
+
+    if (token) {
+      return { token }
+    }
+
+    // иначе делаем auth
+    const initData = context.initData
+
+    const res = await request<{ access_token: string }>("/auth/telegram", {
+      method: "POST",
+      headers: {
+        "X-Init-Data": initData,
+      },
+    })
+
+    localStorage.setItem("accessToken", res.access_token)
+
+    return { token: res.access_token }
+  },
 })
